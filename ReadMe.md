@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lll2004se"><img src="https://www.gitskins.com/api/section/hero?username=lll2004se&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147529636%3Fv%3D4" alt="lll2004se hero visual" /></a>
 </p>
 
-<p align="center"><b>Lokesh Bhandari</b> · Backend or systems engineer<br/><sub>Building intelligent AI systems | Machine Learning | LLM Fine-Tuning | RAG | AI Agents 🚀</sub></p>
+<p align="center"><b>Lokesh Bhandari</b> · AI Engineer | Machine Learning & Generative AI Developer<br/><sub>Building intelligent AI systems | Machine Learning | LLM Fine-Tuning | RAG | AI Agents 🚀</sub></p>
 
 <p align="center"><a href="https://github.com/lll2004se">GitHub</a> · <a href="https://lokesh-bhandari-2004.app.orvisai.com/">Website</a></p>
 
