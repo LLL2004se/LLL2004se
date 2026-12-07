@@ -1,21 +1,68 @@
-# 💫 About Me:
-🔭 I’m currently working on **Building Production-Ready AI Systems, Agentic AI & RAG Applications**<br><br>👯 I’m looking to collaborate on **Generative AI, Machine Learning, LLMs, AI Agents & Open-Source AI Projects**<br><br>🤝 I’m looking for help with **Advanced RAG Architectures, LLM Evaluation, Model Optimization & Scalable AI Deployment**<br><br>🌱 I’m currently learning **LangChain, LangGraph, MCP, FastAPI, LLM Fine-Tuning, Cloud & AI System Design**<br><br>💬 Ask me about **Python, Machine Learning, Deep Learning, Generative AI, RAG, GraphRAG, LoRA Fine-Tuning & AI Agents**<br><br>⚡ Fun fact: **I enjoy turning complex AI concepts into practical, end-to-end engineering projects.**
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lll2004se"><img src="https://www.gitskins.com/api/section/hero?username=lll2004se&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147529636%3Fv%3D4" alt="lll2004se hero visual" /></a>
+</p>
 
+<p align="center"><b>Lokesh Bhandari</b> · Backend or systems engineer<br/><sub>Building intelligent AI systems | Machine Learning | LLM Fine-Tuning | RAG | AI Agents 🚀</sub></p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/lokesh-bhandari-51025725b/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Lokesh Bhandari) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhandarilokesh813@gmail.com) 
+<p align="center"><a href="https://github.com/lll2004se">GitHub</a> · <a href="https://lokesh-bhandari-2004.app.orvisai.com/">Website</a></p>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=LLL2004se&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=LLL2004se&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=LLL2004se&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=LLL2004se&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=lll2004se&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147529636%3Fv%3D4" alt="lll2004se projects visual" />
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=LLL2004se&icon=0&color=0)](https://visitcount.itsvg.in)
+- [enterprise-knowledge-engine](https://github.com/LLL2004se/enterprise-knowledge-engine) · ★ 0 — A FastAPI-based Enterprise Knowledge Intelligence Engine featuring hybrid RAG, GraphRAG, role-based 
+- [evidence-driven-research-agent](https://github.com/LLL2004se/evidence-driven-research-agent) · ★ 0 — An evidence-driven AI research agent with citation validation, LLM-based claim verification, FastAPI
+- [multimodal-document-intelligence](https://github.com/LLL2004se/multimodal-document-intelligence) · ★ 0 — Multimodal Document Intelligence System using OCR, NLP, and AI to extract structured data from invoi
+- [intelligent-customer-support-agent](https://github.com/LLL2004se/intelligent-customer-support-agent) · ★ 0 — Intelligent AI-powered customer support agent with order management, policy enforcement, human appro
+- [domain-specific-llm-finetuning-platform](https://github.com/LLL2004se/domain-specific-llm-finetuning-platform) · ★ 0 — A domain-specific LLM fine-tuning and inference platform using Qwen2.5-0.5B-Instruct, LoRA/PEFT, and
+- [LLL2004se](https://github.com/LLL2004se/LLL2004se) · ★ 0
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=lll2004se&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147529636%3Fv%3D4" alt="lll2004se stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>11</b> public repositories, <b>0</b> stars, <b>1,183</b> contributions in the last year, a longest streak of <b>12</b> days and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=lll2004se&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147529636%3Fv%3D4" alt="lll2004se stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=lll2004se&theme=neon" alt="lll2004se contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=lll2004se&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147529636%3Fv%3D4" alt="lll2004se social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Lokesh Bhandari · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lll2004se">GitSkins</a></sub></p>
